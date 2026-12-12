@@ -2,50 +2,86 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>每日机遇情报站 · 西南交大</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#d6336c" />
+  <title>西南交大学生 · 每日机遇情报站</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header class="hero">
-      <div class="hero-top">
-        <h1>每日机遇情报站</h1>
-        <div class="sync-pill" id="syncPill"><span id="syncText">加载中…</span></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">机</div>
+        <div class="brand-text">
+          <h1>每日机遇情报站</h1>
+          <p>西南交大学生 · 国家战略 / 民生政策 / 公派留学 / 招聘</p>
+        </div>
       </div>
-      <p class="subtitle">西南交大学生专属 · 国家政策 / 公费留学 / 行业机遇 · 每天 08:00 自动更新</p>
-      <div class="sync-notice" id="syncNotice" hidden></div>
-      <p class="source-note" id="sourceNote"></p>
-      <div class="stats">
-        <div class="stat"><span class="stat-num" id="statToday">0</span><span class="stat-label">今日精选</span></div>
-        <div class="stat"><span class="stat-num" id="statTotal">0</span><span class="stat-label">累计归档</span></div>
-        <div class="stat"><span class="stat-num" id="statDeadline">0</span><span class="stat-label">临期提醒</span></div>
-      </div>
-    </header>
-
-    <div class="toolbar">
-      <div class="tabs" id="categoryTabs">
-        <button type="button" data-cat="all" class="tab active">全部</button>
-        <button type="button" data-cat="study_abroad" class="tab">公费留学</button>
-        <button type="button" data-cat="policy" class="tab">国家政策</button>
-        <button type="button" data-cat="industry_recruitment" class="tab">行业 / 招聘</button>
-      </div>
-      <div class="filters">
-        <input type="search" id="searchInput" placeholder="搜索关键词…" />
-        <select id="dateSelect"><option value="all">全部归档</option></select>
-        <label class="check"><input type="checkbox" id="deadlineOnly" /> 临近截止</label>
-        <label class="check"><input type="checkbox" id="undergradOnly" /> 本科生可申</label>
+      <div class="sync-pill" id="syncPill">
+        <span class="sync-dot"></span>
+        <span id="syncText">正在读取更新时间…</span>
       </div>
     </div>
+  </header>
 
-    <div class="result-meta" id="resultMeta"></div>
-    <main id="list"><div class="state-card"><div class="spinner"></div><p>正在加载情报…</p></div></main>
+  <main class="page">
+    <section class="hero">
+      <div class="hero-title">
+        <span class="hero-kicker">DAILY BRIEF</span>
+        <h2>今天有哪些机会值得行动？</h2>
+        <p>每日 08:00 优先汇总国家战略与民生政策，兼顾公派留学与招聘，按重要性排序展示。</p>
+      </div>
+      <div class="hero-stats" id="heroStats">
+        <div class="stat"><strong id="statToday">—</strong><span>最新情报</span></div>
+        <div class="stat"><strong id="statTotal">—</strong><span>累计收录</span></div>
+        <div class="stat"><strong id="statDeadline">—</strong><span>临近截止</span></div>
+      </div>
+    </section>
+
+    <div class="notice" id="syncNotice" hidden></div>
+    <div class="source-note" id="sourceNote"></div>
+
+    <section class="toolbar">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        <input id="searchInput" type="search" placeholder="搜索标题、来源、关键词，如「养老」「新质生产力」「公派」" autocomplete="off" />
+      </div>
+      <div class="filter-row">
+        <div class="tabs" id="categoryTabs">
+          <button type="button" class="tab active" data-cat="all">全部</button>
+          <button type="button" class="tab" data-cat="study_abroad">公费留学</button>
+          <button type="button" class="tab" data-cat="policy">国家政策</button>
+          <button type="button" class="tab" data-cat="industry_recruitment">行业 / 招聘</button>
+        </div>
+        <div class="select-wrap">
+          <select id="dateSelect" aria-label="按日期归档">
+            <option value="all">全部日期</option>
+          </select>
+        </div>
+      </div>
+      <div class="toggle-row">
+        <label class="deadline-toggle">
+          <input type="checkbox" id="deadlineOnly" />
+          <span>只看带截止日期</span>
+        </label>
+        <label class="deadline-toggle">
+          <input type="checkbox" id="undergradOnly" />
+          <span>本科生可申</span>
+        </label>
+      </div>
+    </section>
+
+    <section id="resultMeta" class="result-meta"></section>
+    <section id="list" class="list" aria-live="polite">
+      <div class="state-card"><div class="spinner"></div><p>正在加载情报…</p></div>
+    </section>
 
     <footer class="footer">
-      <p>信息来源：中国政府网、教育部、发改委、国家留学基金委、西南交通大学等官方渠道</p>
-      <p>公费留学一票否决 · 非公派项目不予展示</p>
+      <p>数据来源：中国政府网政策库、民政部、国家卫健委、发改委、教育部、人社部、国家留学基金委、西南交大官网及国际处 / 招生网 / 就业网 / 经管学院。</p>
+      <p>规则：每日 08:00 抓取，优先汇总政策、公派留学与招聘信息，按原文发布日期归档。<br />留学类仅保留公费、公派或全额资助项目并标注资助性质与覆盖范围，非公费一律不展示。<br />抓取失败时保留上次数据并标注更新时间。本站不主动推送，请打开链接查看更新。</p>
     </footer>
-  </div>
+  </main>
+
   <script src="config.js"></script>
   <script src="app.js"></script>
 </body>
