@@ -6,13 +6,13 @@
  *
  * 规则：
  *  1. 公费留学一票否决：非公派/非全额资助丢弃，且必须具备 funding_nature 与 funding_coverage。
- *  2. 每日最多 5 条：留学 ≤2、政策 ≥2、行业 ≥1，余下按重要性补足。
+ *  2. 每日最多 10 条：留学 ≤3、政策 ≥4、行业 ≥2，余下按重要性补足。
  *  3. 抓取失败不覆盖历史数据，仅在 meta 中标记 partial。
  */
 
 export const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
-export const MAX_PER_DAY = 5
-export const MAX_STUDY_ABROAD = 2
+export const MAX_PER_DAY = 10
+export const MAX_STUDY_ABROAD = 3
 export const MAX_AGE_DAYS = 90
 
 export function pad(n) { return String(n).padStart(2, '0') }
@@ -434,7 +434,7 @@ export function byScore(a, b) {
   return String(b.publish_date || '').localeCompare(String(a.publish_date || ''))
 }
 
-export function pickFive(candidates) {
+export function pickDaily(candidates) {
   const study = candidates.filter((x) => x.category === 'study_abroad').sort(byScore)
   const policy = candidates.filter((x) => x.category === 'policy').sort(byScore)
   const industry = candidates.filter((x) => x.category === 'industry_recruitment').sort(byScore)
@@ -442,9 +442,9 @@ export function pickFive(candidates) {
   const add = (x) => { if (x && !chosen.includes(x)) chosen.push(x) }
 
   study.slice(0, MAX_STUDY_ABROAD).forEach(add)
-  policy.slice(0, 2).forEach(add)
-  industry.slice(0, 1).forEach(add)
-  ;[...policy.slice(2), ...study.slice(MAX_STUDY_ABROAD), ...industry.slice(1)]
+  policy.slice(0, 4).forEach(add)
+  industry.slice(0, 2).forEach(add)
+  ;[...policy.slice(4), ...study.slice(MAX_STUDY_ABROAD), ...industry.slice(2)]
     .sort(byScore)
     .forEach((x) => { if (chosen.length < MAX_PER_DAY) add(x) })
 
@@ -563,7 +563,7 @@ export async function runPipeline({ previous, seedAbroad = [], now = new Date() 
     candidates.push(x)
   }
 
-  const chosen = pickFive(candidates)
+  const chosen = pickDaily(candidates)
   for (const x of chosen) await enrich(x)
 
   // 只保留历史上真正入选过的条目；同一天重复运行则用本次结果替换
@@ -587,7 +587,7 @@ export async function runPipeline({ previous, seedAbroad = [], now = new Date() 
       source_total: SOURCES.length + 2, // 含国家留学网 + 人工复核源
       blocked_sources: BLOCKED_SOURCES,
       failed_sources: failed,
-      filter_rule: '公费留学一票否决（仅公派/全额资助且标注覆盖范围与截止日期，本科生可申优先）；留学来源标注自动抓取/搜索核实/人工复核；每日最多 5 条',
+      filter_rule: '公费留学一票否决（仅公派/全额资助且标注覆盖范围与截止日期，本科生可申优先）；留学来源标注自动抓取/搜索核实/人工复核；每日最多 10 条',
       today: TODAY,
       today_ids: chosen.map((x) => x.id)
     },
