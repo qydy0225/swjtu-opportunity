@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-11 13:17",
+    "last_sync": "2026-12-12 13:38",
     "last_status": "partial",
     "source_count": 7,
     "source_total": 8,
@@ -11,14 +11,19 @@
     "failed_sources": [
       "国家留学基金委: 直连 412 且搜索兜底无结果，本日由人工复核源提供"
     ],
-    "filter_rule": "公费留学一票否决（仅公派/全额资助且标注覆盖范围与截止日期，本科生可申优先）；留学来源标注自动抓取/搜索核实/人工复核；每日最多 5 条",
-    "today": "2026-12-11",
+    "filter_rule": "公费留学一票否决（仅公派/全额资助且标注覆盖范围与截止日期，本科生可申优先）；留学来源标注自动抓取/搜索核实/人工复核；每日最多 10 条",
+    "today": "2026-12-12",
     "today_ids": [
       "2e5b815774ab26",
       "2482d020622315",
       "bcb8064ff82407",
       "8ed57143778a55",
-      "c7951923b59b97"
+      "6bf977ec33425a",
+      "73f75eb4457632",
+      "c7951923b59b97",
+      "c086f94dd369f3",
+      "c31a9b124e83f8",
+      "7843159b254f75"
     ]
   },
   "items": [
@@ -41,7 +46,7 @@
       "undergrad_note": "原文明确面向双一流高校在读本科生（四年制大三/五年制大四）",
       "importance": 10,
       "archive_date": "2026-11-19",
-      "pick_date": "2026-12-11"
+      "pick_date": "2026-12-12"
     },
     {
       "id": "bcb8064ff82407",
@@ -62,7 +67,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-02",
-      "pick_date": "2026-12-11"
+      "pick_date": "2026-12-12"
     },
     {
       "id": "8ed57143778a55",
@@ -83,7 +88,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-30",
-      "pick_date": "2026-12-11"
+      "pick_date": "2026-12-12"
     },
     {
       "id": "2482d020622315",
@@ -104,7 +109,91 @@
       "undergrad_note": "以各项目指南为准，需在指南中核对选派类别是否含本科生",
       "importance": 9,
       "archive_date": "2026-11-18",
-      "pick_date": "2026-12-11"
+      "pick_date": "2026-12-12"
+    },
+    {
+      "id": "6bf977ec33425a",
+      "title": "中共中央印发《中国共产党地方委员会工作条例》",
+      "source_name": "中国政府网",
+      "source_url": "https://www.gov.cn/zhengce/202611/content_7086080.htm",
+      "publish_date": "2026-11-15",
+      "category": "policy",
+      "summary": "近日，中共中央印发了修订后的《中国共产党地方委员会工作条例》（以下简称《条例》），并发出通知，要求各地区各部门认真遵照执行。",
+      "funding_nature": null,
+      "funding_coverage": null,
+      "relevance": "国家战略与民生政策方向，影响行业机会与就业环境，西南交大学生可据此调整求职与学习重点。",
+      "action": "阅读原文与配套文件，结合专业背景评估实习和求职方向，留意学校后续宣讲与报名通知。",
+      "deadline": null,
+      "deadline_note": null,
+      "source_mode": "auto",
+      "undergrad_ok": false,
+      "undergrad_note": null,
+      "importance": 9,
+      "archive_date": "2026-11-15",
+      "pick_date": "2026-12-12"
+    },
+    {
+      "id": "73f75eb4457632",
+      "title": "国家发展改革委奋进“十五五”系列新闻发布会 介绍共建“一带一路”有关情况",
+      "source_name": "国家发展和改革委员会",
+      "source_url": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261111_1408783.html",
+      "publish_date": "2026-11-11",
+      "category": "policy",
+      "summary": "国家发展和改革委员会发布政策信息《国家发展改革委奋进“十五五”系列新闻发布会 介绍共建“一带一路”有关情况》，详情请查看原文。",
+      "funding_nature": null,
+      "funding_coverage": null,
+      "relevance": "国家战略与民生政策方向，影响行业机会与就业环境，西南交大学生可据此调整求职与学习重点。",
+      "action": "阅读原文与配套文件，结合专业背景评估实习和求职方向，留意学校后续宣讲与报名通知。",
+      "deadline": null,
+      "deadline_note": null,
+      "source_mode": "auto",
+      "undergrad_ok": false,
+      "undergrad_note": null,
+      "importance": 9,
+      "archive_date": "2026-11-11",
+      "pick_date": "2026-12-12"
+    },
+    {
+      "id": "c31a9b124e83f8",
+      "title": "国家发展改革委举行奋进“十五五”系列新闻发布会 介绍增进民生福祉有关情况",
+      "source_name": "国家发展和改革委员会",
+      "source_url": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261110_1408749.html",
+      "publish_date": "2026-11-10",
+      "category": "policy",
+      "summary": "国家发展和改革委员会发布政策信息《国家发展改革委举行奋进“十五五”系列新闻发布会 介绍增进民生福祉有关情况》，详情请查看原文。",
+      "funding_nature": null,
+      "funding_coverage": null,
+      "relevance": "国家战略与民生政策方向，影响行业机会与就业环境，西南交大学生可据此调整求职与学习重点。",
+      "action": "阅读原文与配套文件，结合专业背景评估实习和求职方向，留意学校后续宣讲与报名通知。",
+      "deadline": null,
+      "deadline_note": null,
+      "source_mode": "auto",
+      "undergrad_ok": false,
+      "undergrad_note": null,
+      "importance": 9,
+      "archive_date": "2026-11-10",
+      "pick_date": "2026-12-12"
+    },
+    {
+      "id": "7843159b254f75",
+      "title": "中共中央发出通知 部署党的二十一大代表选举工作",
+      "source_name": "中国政府网",
+      "source_url": "https://www.gov.cn/zhengce/202611/content_7085529.htm",
+      "publish_date": "2026-11-07",
+      "category": "policy",
+      "summary": "党的二十届五中全会决定，党的二十一大于2027年下半年在北京召开。",
+      "funding_nature": null,
+      "funding_coverage": null,
+      "relevance": "国家战略与民生政策方向，影响行业机会与就业环境，西南交大学生可据此调整求职与学习重点。",
+      "action": "阅读原文与配套文件，结合专业背景评估实习和求职方向，留意学校后续宣讲与报名通知。",
+      "deadline": null,
+      "deadline_note": null,
+      "source_mode": "auto",
+      "undergrad_ok": false,
+      "undergrad_note": null,
+      "importance": 9,
+      "archive_date": "2026-11-07",
+      "pick_date": "2026-12-12"
     },
     {
       "id": "c7951923b59b97",
@@ -125,7 +214,28 @@
       "undergrad_note": null,
       "importance": 8,
       "archive_date": "2026-12-04",
-      "pick_date": "2026-12-11"
+      "pick_date": "2026-12-12"
+    },
+    {
+      "id": "c086f94dd369f3",
+      "title": "西南交通大学与中国移动四川公司举行战略合作协议签约仪式 2026-12-11",
+      "source_name": "西南交通大学新闻网",
+      "source_url": "http://news.swjtu.edu.cn/info/8081/207836.htm",
+      "publish_date": "2026-12-11",
+      "category": "industry_recruitment",
+      "summary": "12月10日上午，西南交通大学与中国移动四川公司战略合作协议签约仪式在中国移动四川公司举行。西南交通大学校长王平，中国移动四川公司党委书记、董事长、总经理马奎，学校党委常委、副校长刘长军，中国移动四川公司党委委员、董事、副总经理牛怡出席会议",
+      "funding_nature": null,
+      "funding_coverage": null,
+      "relevance": "与西南交大学生实习、求职或学科竞赛相关，可直接转化为投递与报名行动。",
+      "action": "查看岗位 / 活动要求，准备简历或报名材料，在截止前完成投递。",
+      "deadline": null,
+      "deadline_note": null,
+      "source_mode": "auto",
+      "undergrad_ok": false,
+      "undergrad_note": null,
+      "importance": 6,
+      "archive_date": "2026-12-11",
+      "pick_date": "2026-12-12"
     }
   ]
 }
