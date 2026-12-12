@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>每日机遇情报站 · 西南交大</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-top">
+        <h1>每日机遇情报站</h1>
+        <div class="sync-pill" id="syncPill"><span id="syncText">加载中…</span></div>
+      </div>
+      <p class="subtitle">西南交大学生专属 · 国家政策 / 公费留学 / 行业机遇 · 每天 08:00 自动更新</p>
+      <div class="sync-notice" id="syncNotice" hidden></div>
+      <p class="source-note" id="sourceNote"></p>
+      <div class="stats">
+        <div class="stat"><span class="stat-num" id="statToday">0</span><span class="stat-label">今日精选</span></div>
+        <div class="stat"><span class="stat-num" id="statTotal">0</span><span class="stat-label">累计归档</span></div>
+        <div class="stat"><span class="stat-num" id="statDeadline">0</span><span class="stat-label">临期提醒</span></div>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="tabs" id="categoryTabs">
+        <button data-cat="all" class="active">全部</button>
+        <button data-cat="study_abroad">公费留学</button>
+        <button data-cat="policy">国家政策</button>
+        <button data-cat="industry_recruitment">行业 / 招聘</button>
+      </div>
+      <div class="filters">
+        <input type="search" id="searchInput" placeholder="搜索关键词…" />
+        <select id="dateSelect"><option value="all">全部归档</option></select>
+        <label class="check"><input type="checkbox" id="deadlineOnly" /> 临近截止</label>
+        <label class="check"><input type="checkbox" id="undergradOnly" /> 本科生可申</label>
+      </div>
+    </div>
+
+    <div class="result-meta" id="resultMeta"></div>
+    <main id="list"><div class="state-card"><div class="spinner"></div><p>正在加载情报…</p></div></main>
+
+    <footer class="footer">
+      <p>信息来源：中国政府网、教育部、发改委、国家留学基金委、西南交通大学等官方渠道</p>
+      <p>公费留学一票否决 · 非公派项目不予展示</p>
+    </footer>
+  </div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
