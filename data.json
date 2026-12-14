@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-13 09:24",
+    "last_sync": "2026-12-14 09:16",
     "last_status": "partial",
     "source_count": 4,
     "source_total": 8,
@@ -9,24 +9,24 @@
       "人力资源社会保障部（mohrss.gov.cn，JS 挑战）"
     ],
     "failed_sources": [
+      "教育部: This operation was aborted",
       "民政部: fetch failed",
-      "西南交通大学新闻网: fetch failed",
       "西南交通大学经济管理学院: fetch failed",
       "国家留学基金委: 直连 412 且搜索兜底无结果，本日由人工复核源提供"
     ],
     "filter_rule": "公费留学一票否决（仅公派/全额资助且标注覆盖范围与截止日期，本科生可申优先）；留学来源标注自动抓取/搜索核实/人工复核；每日最多 10 条",
-    "today": "2026-12-13",
+    "today": "2026-12-14",
     "today_ids": [
       "2e5b815774ab26",
       "2482d020622315",
       "bcb8064ff82407",
-      "8ed57143778a55",
       "6bf977ec33425a",
       "73f75eb4457632",
       "c31a9b124e83f8",
+      "c7951923b59b97",
+      "c086f94dd369f3",
       "7843159b254f75",
-      "b860ccb307c77b",
-      "6648adb412108d"
+      "b860ccb307c77b"
     ]
   },
   "items": [
@@ -49,7 +49,7 @@
       "undergrad_note": "原文明确面向双一流高校在读本科生（四年制大三/五年制大四）",
       "importance": 10,
       "archive_date": "2026-11-19",
-      "pick_date": "2026-12-13"
+      "pick_date": "2026-12-14"
     },
     {
       "id": "bcb8064ff82407",
@@ -70,7 +70,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-02",
-      "pick_date": "2026-12-13"
+      "pick_date": "2026-12-14"
     },
     {
       "id": "8ed57143778a55",
@@ -112,7 +112,7 @@
       "undergrad_note": "以各项目指南为准，需在指南中核对选派类别是否含本科生",
       "importance": 9,
       "archive_date": "2026-11-18",
-      "pick_date": "2026-12-13"
+      "pick_date": "2026-12-14"
     },
     {
       "id": "6bf977ec33425a",
@@ -133,7 +133,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-15",
-      "pick_date": "2026-12-13"
+      "pick_date": "2026-12-14"
     },
     {
       "id": "73f75eb4457632",
@@ -154,7 +154,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-11",
-      "pick_date": "2026-12-13"
+      "pick_date": "2026-12-14"
     },
     {
       "id": "c31a9b124e83f8",
@@ -175,7 +175,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-10",
-      "pick_date": "2026-12-13"
+      "pick_date": "2026-12-14"
     },
     {
       "id": "7843159b254f75",
@@ -196,7 +196,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-07",
-      "pick_date": "2026-12-13"
+      "pick_date": "2026-12-14"
     },
     {
       "id": "b860ccb307c77b",
@@ -217,7 +217,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-06",
-      "pick_date": "2026-12-13"
+      "pick_date": "2026-12-14"
     },
     {
       "id": "6648adb412108d",
@@ -247,7 +247,7 @@
       "source_url": "http://news.swjtu.edu.cn/info/8071/207356.htm",
       "publish_date": "2026-12-04",
       "category": "industry_recruitment",
-      "summary": "近日，“赓续红色血脉，走好新时代长征路”全国高校接力宣讲活动（成都站）启动仪式在西南交通大学举行。来自清华大学、西安交通大学等全国18所高校的理论宣讲团师生代表齐聚交大，共同回望长征光辉历程，感悟伟大长征精神。西南交通大学党委副书记郭俊出席",
+      "summary": "西南交通大学新闻网发布信息《“赓续红色血脉，走好新时代长征路”全国高校接力宣讲活动（成都站）启动仪式在西南交大举行 2026-12-04》，详情请查看原文。",
       "funding_nature": null,
       "funding_coverage": null,
       "relevance": "与西南交大学生实习、求职或学科竞赛相关，可直接转化为投递与报名行动。",
@@ -259,7 +259,7 @@
       "undergrad_note": null,
       "importance": 8,
       "archive_date": "2026-12-04",
-      "pick_date": "2026-12-12"
+      "pick_date": "2026-12-14"
     },
     {
       "id": "c086f94dd369f3",
@@ -268,7 +268,7 @@
       "source_url": "http://news.swjtu.edu.cn/info/8081/207836.htm",
       "publish_date": "2026-12-11",
       "category": "industry_recruitment",
-      "summary": "12月10日上午，西南交通大学与中国移动四川公司战略合作协议签约仪式在中国移动四川公司举行。西南交通大学校长王平，中国移动四川公司党委书记、董事长、总经理马奎，学校党委常委、副校长刘长军，中国移动四川公司党委委员、董事、副总经理牛怡出席会议",
+      "summary": "西南交通大学新闻网发布信息《西南交通大学与中国移动四川公司举行战略合作协议签约仪式 2026-12-11》，详情请查看原文。",
       "funding_nature": null,
       "funding_coverage": null,
       "relevance": "与西南交大学生实习、求职或学科竞赛相关，可直接转化为投递与报名行动。",
@@ -280,7 +280,7 @@
       "undergrad_note": null,
       "importance": 6,
       "archive_date": "2026-12-11",
-      "pick_date": "2026-12-12"
+      "pick_date": "2026-12-14"
     }
   ]
 }
