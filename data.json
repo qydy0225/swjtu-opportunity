@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_sync": "2026-12-15 09:17",
+    "last_sync": "2026-12-16 08:56",
     "last_status": "partial",
     "source_count": 4,
     "source_total": 8,
@@ -15,9 +15,10 @@
       "国家留学基金委: 直连 412 且搜索兜底无结果，本日由人工复核源提供"
     ],
     "filter_rule": "公费留学一票否决（仅公派/全额资助且标注覆盖范围与截止日期，本科生可申优先）；留学来源标注自动抓取/搜索核实/人工复核；每日最多 10 条",
-    "today": "2026-12-15",
+    "today": "2026-12-16",
     "today_ids": [
       "2482d020622315",
+      "a6b5ab87593b65",
       "bcb8064ff82407",
       "8ed57143778a55",
       "6bf977ec33425a",
@@ -25,8 +26,7 @@
       "c31a9b124e83f8",
       "7843159b254f75",
       "b860ccb307c77b",
-      "6648adb412108d",
-      "d794cc73a07360"
+      "6648adb412108d"
     ]
   },
   "items": [
@@ -52,6 +52,27 @@
       "pick_date": "2026-12-14"
     },
     {
+      "id": "a6b5ab87593b65",
+      "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+      "source_name": "中国政府网",
+      "source_url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+      "publish_date": "2026-12-15",
+      "category": "policy",
+      "summary": "原则同意《国家重要江河（太湖）流域防洪规划》，请认真组织实施。",
+      "funding_nature": null,
+      "funding_coverage": null,
+      "relevance": "国家战略与民生政策方向，影响行业机会与就业环境，西南交大学生可据此调整求职与学习重点。",
+      "action": "阅读原文与配套文件，结合专业背景评估实习和求职方向，留意学校后续宣讲与报名通知。",
+      "deadline": null,
+      "deadline_note": null,
+      "source_mode": "auto",
+      "undergrad_ok": false,
+      "undergrad_note": null,
+      "importance": 9,
+      "archive_date": "2026-12-15",
+      "pick_date": "2026-12-16"
+    },
+    {
       "id": "bcb8064ff82407",
       "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
       "source_name": "中国政府网",
@@ -70,7 +91,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-02",
-      "pick_date": "2026-12-15"
+      "pick_date": "2026-12-16"
     },
     {
       "id": "8ed57143778a55",
@@ -91,7 +112,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-30",
-      "pick_date": "2026-12-15"
+      "pick_date": "2026-12-16"
     },
     {
       "id": "2482d020622315",
@@ -112,7 +133,7 @@
       "undergrad_note": "以各项目指南为准，需在指南中核对选派类别是否含本科生",
       "importance": 9,
       "archive_date": "2026-11-18",
-      "pick_date": "2026-12-15"
+      "pick_date": "2026-12-16"
     },
     {
       "id": "6bf977ec33425a",
@@ -133,7 +154,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-15",
-      "pick_date": "2026-12-15"
+      "pick_date": "2026-12-16"
     },
     {
       "id": "73f75eb4457632",
@@ -154,7 +175,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-11",
-      "pick_date": "2026-12-15"
+      "pick_date": "2026-12-16"
     },
     {
       "id": "c31a9b124e83f8",
@@ -175,7 +196,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-10",
-      "pick_date": "2026-12-15"
+      "pick_date": "2026-12-16"
     },
     {
       "id": "7843159b254f75",
@@ -196,7 +217,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-07",
-      "pick_date": "2026-12-15"
+      "pick_date": "2026-12-16"
     },
     {
       "id": "b860ccb307c77b",
@@ -217,7 +238,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-06",
-      "pick_date": "2026-12-15"
+      "pick_date": "2026-12-16"
     },
     {
       "id": "6648adb412108d",
@@ -238,7 +259,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-05",
-      "pick_date": "2026-12-15"
+      "pick_date": "2026-12-16"
     },
     {
       "id": "d794cc73a07360",
