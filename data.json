@@ -1,21 +1,22 @@
 {
   "meta": {
-    "last_sync": "2026-12-25 08:39",
+    "last_sync": "2026-12-26 08:39",
     "last_status": "partial",
-    "source_count": 4,
+    "source_count": 3,
     "source_total": 8,
     "blocked_sources": [
       "中国留学网（cscse.edu.cn，连接失败）",
       "人力资源社会保障部（mohrss.gov.cn，JS 挑战）"
     ],
     "failed_sources": [
+      "教育部: This operation was aborted",
       "民政部: fetch failed",
       "西南交通大学新闻网: fetch failed",
       "西南交通大学经济管理学院: fetch failed",
       "国家留学基金委: 直连 412 且搜索兜底无结果，本日由人工复核源提供"
     ],
     "filter_rule": "公费留学一票否决（仅公派/全额资助且标注覆盖范围与截止日期，本科生可申优先）；留学来源标注自动抓取/搜索核实/人工复核；每日最多 10 条",
-    "today": "2026-12-25",
+    "today": "2026-12-26",
     "today_ids": [
       "2482d020622315",
       "2fb95c1f461438",
@@ -70,7 +71,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-24",
-      "pick_date": "2026-12-25"
+      "pick_date": "2026-12-26"
     },
     {
       "id": "d1f0a1ff1d82f8",
@@ -91,7 +92,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-23",
-      "pick_date": "2026-12-25"
+      "pick_date": "2026-12-26"
     },
     {
       "id": "a6b5ab87593b65",
@@ -112,7 +113,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-15",
-      "pick_date": "2026-12-25"
+      "pick_date": "2026-12-26"
     },
     {
       "id": "bcb8064ff82407",
@@ -133,7 +134,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-02",
-      "pick_date": "2026-12-25"
+      "pick_date": "2026-12-26"
     },
     {
       "id": "8ed57143778a55",
@@ -175,7 +176,7 @@
       "undergrad_note": "以各项目指南为准，需在指南中核对选派类别是否含本科生",
       "importance": 9,
       "archive_date": "2026-11-18",
-      "pick_date": "2026-12-25"
+      "pick_date": "2026-12-26"
     },
     {
       "id": "6bf977ec33425a",
@@ -196,7 +197,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-15",
-      "pick_date": "2026-12-25"
+      "pick_date": "2026-12-26"
     },
     {
       "id": "73f75eb4457632",
@@ -217,7 +218,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-11",
-      "pick_date": "2026-12-25"
+      "pick_date": "2026-12-26"
     },
     {
       "id": "c31a9b124e83f8",
@@ -238,7 +239,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-10",
-      "pick_date": "2026-12-25"
+      "pick_date": "2026-12-26"
     },
     {
       "id": "7843159b254f75",
@@ -259,7 +260,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-07",
-      "pick_date": "2026-12-25"
+      "pick_date": "2026-12-26"
     },
     {
       "id": "b860ccb307c77b",
@@ -280,7 +281,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-11-06",
-      "pick_date": "2026-12-25"
+      "pick_date": "2026-12-26"
     },
     {
       "id": "6648adb412108d",
