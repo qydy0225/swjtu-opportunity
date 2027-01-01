@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_sync": "2026-12-31 08:37",
+    "last_sync": "2027-01-01 08:40",
     "last_status": "partial",
-    "source_count": 4,
+    "source_count": 5,
     "source_total": 8,
     "blocked_sources": [
       "中国留学网（cscse.edu.cn，连接失败）",
@@ -11,22 +11,21 @@
     "failed_sources": [
       "民政部: fetch failed",
       "西南交通大学新闻网: fetch failed",
-      "西南交通大学经济管理学院: fetch failed",
       "国家留学基金委: 直连 412 且搜索兜底无结果，本日由人工复核源提供"
     ],
     "filter_rule": "公费留学一票否决（仅公派/全额资助且标注覆盖范围与截止日期，本科生可申优先）；留学来源标注自动抓取/搜索核实/人工复核；每日最多 10 条",
-    "today": "2026-12-31",
+    "today": "2027-01-01",
     "today_ids": [
       "2482d020622315",
+      "d49e08300d4508",
+      "381ca2e3da7de5",
       "b9c3cb2d98f8f7",
       "1fc8bd79982d1b",
+      "5560b81c6625f7",
+      "f394aeb59275aa",
       "b76c288d7563bd",
       "f1d6bfa257fc1a",
-      "025addb1d46299",
-      "d1f0a1ff1d82f8",
-      "a6b5ab87593b65",
-      "bcb8064ff82407",
-      "6bf977ec33425a"
+      "025addb1d46299"
     ]
   },
   "items": [
@@ -52,6 +51,48 @@
       "pick_date": "2026-12-14"
     },
     {
+      "id": "d49e08300d4508",
+      "title": "国务院关于修改和废止部分行政法规的决定",
+      "source_name": "中国政府网",
+      "source_url": "https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
+      "publish_date": "2026-12-31",
+      "category": "policy",
+      "summary": "《国务院关于修改和废止部分行政法规的决定》已经2026年12月11日国务院第103次常务会议通过，现予公布，自公布之日起施行。",
+      "funding_nature": null,
+      "funding_coverage": null,
+      "relevance": "国家战略与民生政策方向，影响行业机会与就业环境，西南交大学生可据此调整求职与学习重点。",
+      "action": "阅读原文与配套文件，结合专业背景评估实习和求职方向，留意学校后续宣讲与报名通知。",
+      "deadline": null,
+      "deadline_note": null,
+      "source_mode": "auto",
+      "undergrad_ok": false,
+      "undergrad_note": null,
+      "importance": 9,
+      "archive_date": "2026-12-31",
+      "pick_date": "2027-01-01"
+    },
+    {
+      "id": "381ca2e3da7de5",
+      "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+      "source_name": "中国政府网",
+      "source_url": "https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
+      "publish_date": "2026-12-31",
+      "category": "policy",
+      "summary": "根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国务院决定于2027年开展第三次全国污染源普查。",
+      "funding_nature": null,
+      "funding_coverage": null,
+      "relevance": "国家战略与民生政策方向，影响行业机会与就业环境，西南交大学生可据此调整求职与学习重点。",
+      "action": "阅读原文与配套文件，结合专业背景评估实习和求职方向，留意学校后续宣讲与报名通知。",
+      "deadline": null,
+      "deadline_note": null,
+      "source_mode": "auto",
+      "undergrad_ok": false,
+      "undergrad_note": null,
+      "importance": 9,
+      "archive_date": "2026-12-31",
+      "pick_date": "2027-01-01"
+    },
+    {
       "id": "b9c3cb2d98f8f7",
       "title": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
       "source_name": "中国政府网",
@@ -70,7 +111,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-30",
-      "pick_date": "2026-12-31"
+      "pick_date": "2027-01-01"
     },
     {
       "id": "1fc8bd79982d1b",
@@ -91,7 +132,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-30",
-      "pick_date": "2026-12-31"
+      "pick_date": "2027-01-01"
     },
     {
       "id": "b76c288d7563bd",
@@ -112,7 +153,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-30",
-      "pick_date": "2026-12-31"
+      "pick_date": "2027-01-01"
     },
     {
       "id": "f1d6bfa257fc1a",
@@ -133,7 +174,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-28",
-      "pick_date": "2026-12-31"
+      "pick_date": "2027-01-01"
     },
     {
       "id": "025addb1d46299",
@@ -154,7 +195,7 @@
       "undergrad_note": null,
       "importance": 9,
       "archive_date": "2026-12-28",
-      "pick_date": "2026-12-31"
+      "pick_date": "2027-01-01"
     },
     {
       "id": "2fb95c1f461438",
@@ -280,7 +321,7 @@
       "undergrad_note": "以各项目指南为准，需在指南中核对选派类别是否含本科生",
       "importance": 9,
       "archive_date": "2026-11-18",
-      "pick_date": "2026-12-31"
+      "pick_date": "2027-01-01"
     },
     {
       "id": "6bf977ec33425a",
@@ -491,6 +532,48 @@
       "importance": 6,
       "archive_date": "2026-12-29",
       "pick_date": "2026-12-30"
+    },
+    {
+      "id": "5560b81c6625f7",
+      "title": "2027气候与能源金融国际会议征文启事 2026/12/29",
+      "source_name": "西南交通大学经济管理学院",
+      "source_url": "https://glxy.swjtu.edu.cn/info/1335/63105.htm",
+      "publish_date": "2026-12-29",
+      "category": "industry_recruitment",
+      "summary": "主题：智能向善，金融向绿：AI时代的气候与能源金融创新时间：2027年6月11日-13日，成都为推动学科交叉融合与前沿研究创新，加强国内外学者在气候与能源金融领域的交流与合作，由中国优选法统筹法与经济数学研究会气候金融研究分会主办，西南交通",
+      "funding_nature": null,
+      "funding_coverage": null,
+      "relevance": "与西南交大学生实习、求职或学科竞赛相关，可直接转化为投递与报名行动。",
+      "action": "查看岗位 / 活动要求，准备简历或报名材料，在截止前完成投递。",
+      "deadline": null,
+      "deadline_note": null,
+      "source_mode": "auto",
+      "undergrad_ok": false,
+      "undergrad_note": null,
+      "importance": 6,
+      "archive_date": "2026-12-29",
+      "pick_date": "2027-01-01"
+    },
+    {
+      "id": "f394aeb59275aa",
+      "title": "宁波诺丁汉大学一行到我院交流座谈 2026/12/28",
+      "source_name": "西南交通大学经济管理学院",
+      "source_url": "https://glxy.swjtu.edu.cn/info/1338/63085.htm",
+      "publish_date": "2026-12-28",
+      "category": "industry_recruitment",
+      "summary": "2026年12月24日下午，宁波诺丁汉大学协理副校长毛日佑一行到访西南交通大学经济管理学院，双方在九里校区零号楼0629会议室交流座谈。经济管理学院主持行政工作副院长李良，党委副书记余小英，分管本科教学副院长聂佳佳，以及相关中心主任参加座谈",
+      "funding_nature": null,
+      "funding_coverage": null,
+      "relevance": "与西南交大学生实习、求职或学科竞赛相关，可直接转化为投递与报名行动。",
+      "action": "查看岗位 / 活动要求，准备简历或报名材料，在截止前完成投递。",
+      "deadline": null,
+      "deadline_note": null,
+      "source_mode": "auto",
+      "undergrad_ok": false,
+      "undergrad_note": null,
+      "importance": 6,
+      "archive_date": "2026-12-28",
+      "pick_date": "2027-01-01"
     },
     {
       "id": "c086f94dd369f3",
